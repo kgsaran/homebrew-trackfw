@@ -5,21 +5,21 @@
 class Trackfw < Formula
   desc "Governed software delivery framework: ADR → REQ → ROADMAP → kanban"
   homepage "https://github.com/kgsaran/trackfw"
-  version "11.9.2"
+  version "11.9.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/kgsaran/trackfw/releases/download/v11.9.2/trackfw_11.9.2_darwin_amd64.tar.gz"
-      sha256 "041e7c29d3fa9e590c912816fcaf56b95c44214774486628fe13626d389cf3a7"
+      url "https://github.com/kgsaran/trackfw/releases/download/v11.9.3/trackfw_11.9.3_darwin_amd64.tar.gz"
+      sha256 "9c62099fa3fc8f9defcc88c640fa869ec276cff0fd58ee13ef0bfdf5dc8d4151"
 
       define_method(:install) do
         bin.install "trackfw"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/kgsaran/trackfw/releases/download/v11.9.2/trackfw_11.9.2_darwin_arm64.tar.gz"
-      sha256 "f68291608bb19bd3dbc8153c1b901f0084053587a674aa4287424cdcd67cb446"
+      url "https://github.com/kgsaran/trackfw/releases/download/v11.9.3/trackfw_11.9.3_darwin_arm64.tar.gz"
+      sha256 "18eeba73f226c3de6e1aebd60c294779e7bf43865430991ff5cc634c6b69bfcd"
 
       define_method(:install) do
         bin.install "trackfw"
@@ -29,15 +29,15 @@ class Trackfw < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kgsaran/trackfw/releases/download/v11.9.2/trackfw_11.9.2_linux_amd64.tar.gz"
-      sha256 "9789b61a4151bfd16f0f803b3f22c76be66daab595302a211357af02143d8ecb"
+      url "https://github.com/kgsaran/trackfw/releases/download/v11.9.3/trackfw_11.9.3_linux_amd64.tar.gz"
+      sha256 "5a3c81f7d0edb10c176304202768582668afdcc6d4c7834fb51e663e30cb9096"
       define_method(:install) do
         bin.install "trackfw"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/kgsaran/trackfw/releases/download/v11.9.2/trackfw_11.9.2_linux_arm64.tar.gz"
-      sha256 "2740e1b2153de3087a6f194d32cfcf0c8da6557df71f793c8ca28c2384b8868e"
+      url "https://github.com/kgsaran/trackfw/releases/download/v11.9.3/trackfw_11.9.3_linux_arm64.tar.gz"
+      sha256 "e5d151b4338b8b5c3c30706e8b3aedca0b7435bd1368dfa7d4479160970c2092"
       define_method(:install) do
         bin.install "trackfw"
       end
